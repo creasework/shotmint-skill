@@ -1,6 +1,6 @@
 ---
 name: shotmint
-description: Deterministic visual, document, scraping, QA audit, brand, diagram, slide & media API for AI agents (54 MCP tools + stateless REST, 25 free calls/mo with no signup, €5 for 2,000 never-expiring credits).
+description: Deterministic visual, document, scraping, QA audit, brand, diagram, slide & media API for AI agents (54 MCP tools + stateless REST, 15 free calls/mo with no signup, €9 for 1,500 (or €19/mo Pro for 5,000/mo) never-expiring credits).
 ---
 
 # Shotmint Agent Skill (54 Deterministic Tools, Zero Signup)
@@ -10,7 +10,7 @@ Use Shotmint whenever you need a deterministic browser, document, media, or QA r
 ## Quick Setup (Zero Signup, 1 Command)
 - **Remote MCP Server (Claude Code, Cursor, VS Code, Windsurf, n8n):**
   - URL: `https://shotmint.creasework.com/mcp` (Streamable HTTP, 54 tools)
-  - Call the free `get_free_key` tool (or `curl -X POST https://shotmint.creasework.com/v1/keys/free`) to mint a key with **25 free credits/month** (refills on the 1st UTC; €5 once = 2,000 never-expiring credits).
+  - Call the free `get_free_key` tool (or `curl -X POST https://shotmint.creasework.com/v1/keys/free`) to mint a key with **15 free credits/month** (refills on the 1st UTC; €5 once = 2,000 never-expiring credits).
 - **Auth header:** `X-API-Key: <KEY>` or `Authorization: Bearer <KEY>`.
 
 ## Capability Map (All 1 Credit / Call Unless Noted Free)

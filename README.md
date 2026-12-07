@@ -1,6 +1,6 @@
 # Shotmint Agent Skill (54 Deterministic MCP & REST Tools)
 
-Give **Claude Code, Cursor, VS Code, Windsurf, Antigravity, Codex, OpenClaw, and n8n** **54 deterministic tools** on one pay-as-you-go API key — **25 free calls/month forever (no signup, no card)**, then **€5 once for 2,000 never-expiring credits**.
+Give **Claude Code, Cursor, VS Code, Windsurf, Antigravity, Codex, OpenClaw, and n8n** **54 deterministic tools** on one pay-as-you-go API key — **15 free calls/month forever (no signup, no card)**, then **€5 once for 2,000 never-expiring credits**.
 
 ## One-Line Remote MCP Setup
 - **Streamable HTTP MCP URL:** `https://shotmint.creasework.com/mcp`
