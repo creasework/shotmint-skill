@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "shotmint": {
+      "type": "http",
+      "url": "https://shotmint.creasework.com/mcp"
+    }
+  }
+}
