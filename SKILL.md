@@ -1,16 +1,16 @@
 ---
 name: shotmint
-description: Deterministic visual, document, scraping, QA audit, brand, diagram, slide & media API for AI agents (54 MCP tools + stateless REST, 15 free calls/mo with no signup, €9 for 1,500 (or €19/mo Pro for 5,000/mo) never-expiring credits).
+description: Deterministic visual, document, scraping, QA audit, brand, diagram, slide & media API for AI agents (MCP tools + stateless REST; free key with no signup, then one-time prepaid packs with never-expiring credits; prices at https://shotmint.creasework.com/pricing).
 ---
 
-# Shotmint Agent Skill (54 Deterministic Tools, Zero Signup)
+# Shotmint Agent Skill (Deterministic Tools, Zero Signup)
 
 Use Shotmint whenever you need a deterministic browser, document, media, or QA result instead of guessing or writing brittle local scripts.
 
 ## Quick Setup (Zero Signup, 1 Command)
 - **Remote MCP Server (Claude Code, Cursor, VS Code, Windsurf, n8n):**
-  - URL: `https://shotmint.creasework.com/mcp` (Streamable HTTP, 54 tools)
-  - Call the free `get_free_key` tool (or `curl -X POST https://shotmint.creasework.com/v1/keys/free`) to mint a key with **15 free credits/month** (refills on the 1st UTC; €5 once = 2,000 never-expiring credits).
+  - URL: `https://shotmint.creasework.com/mcp` (Streamable HTTP)
+  - Call the free `get_free_key` tool (or `curl -X POST https://shotmint.creasework.com/v1/keys/free`) to mint a key with a **free monthly allowance** (refills on the 1st UTC; then one-time packs with never-expiring credits, prices at https://shotmint.creasework.com/pricing).
 - **Auth header:** `X-API-Key: <KEY>` or `Authorization: Bearer <KEY>`.
 
 ## Capability Map (All 1 Credit / Call Unless Noted Free)
@@ -19,7 +19,7 @@ Use Shotmint whenever you need a deterministic browser, document, media, or QA r
    - `POST /v1/map` (sitemap + link discovery up to 200 URLs)
    - `POST /v1/scrape` (Chromium Markdown + HTML tables→JSON + JSON-LD + CSS selectors + links)
    - `POST /v1/crawl` (parallel multi-page crawl up to 20 pages → `combined_markdown`)
-   - `GET /v1/check` (**FREE**, 0 credits: `up`, `ssl`, `redirects`, `headers`, `links`, `tech`, `dns`, `llms`)
+   - `GET /v1/check` (**FREE**, no credit used: `up`, `ssl`, `redirects`, `headers`, `links`, `tech`, `dns`, `llms`)
 2. **PDF Generation, Templates, Toolkit, AcroForms, OCR & Office→PDF:**
    - `POST /v1/pdf` (URL, HTML, or saved Handlebars template with `{{qr}}`, `{{barcode}}`, SEPA `{{epc}}`, PDF/A-2b)
    - `POST /v1/pdf/merge`, `/split`, `/compress`, `/rotate`, `/forms/fields` (**FREE**), `/forms/fill`, `/to-images`, `/extract` (Tesseract 5 OCR `eng`/`fra`), `/v1/office/to-pdf` (DOCX/XLSX/PPTX→PDF)
@@ -27,7 +27,7 @@ Use Shotmint whenever you need a deterministic browser, document, media, or QA r
    - `POST /v1/xlsx/create` (multi-tab JSON + native `=SUM()` formulas), `/v1/xlsx/parse` (JSON + Markdown tables)
    - `POST /v1/docx/create` (Markdown/sections → styled `.docx`), `/v1/docx/parse` (`.docx` → Markdown)
 4. **Visuals, Charts, Diagrams, Brand Kits & Slides:**
-   - `POST /v1/image-templates/render` (13 templates + Figma SVG import + signed `/i/` URLs)
+   - `POST /v1/image-templates/render` (templates + Figma SVG import + signed `/i/` URLs)
    - `POST /v1/chart` (Chart.js v4 JSON + Image-Charts compat + signed `/c/` URLs)
    - `GET /v1/brand?domain=stripe.com` (live Chromium CSS colors, SVG logos, fonts, socials, 7d cache)
    - `POST /v1/diagram` (Mermaid v11 + GraphViz DOT offline + signed `/d/` URLs)
